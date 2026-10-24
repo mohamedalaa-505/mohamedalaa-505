@@ -9,8 +9,10 @@ I like picking up new technologies and putting them to work on real problems. Ri
 ## 💻 Programming Languages
 
 <p>
-  <img src="https://skillicons.dev/icons?i=py,cpp,js,ts" alt="Programming Languages" />
+  <img src="https://skillicons.dev/icons?i=py,cpp" alt="Programming Languages" />
 </p>
+
+Python · C++
 
 ## 🛠️ Tech Stack
 
@@ -18,11 +20,15 @@ I like picking up new technologies and putting them to work on real problems. Ri
   <img src="https://skillicons.dev/icons?i=pytorch,tensorflow,sklearn,pandas,numpy,opencv,fastapi" alt="Tech Stack" />
 </p>
 
+PyTorch · TensorFlow · scikit-learn · pandas · NumPy · OpenCV · FastAPI
+
 ## 🧰 Tools & Utilities
 
 <p>
   <img src="https://skillicons.dev/icons?i=git,github,docker,linux,githubactions,postman,vscode" alt="Tools and Utilities" />
 </p>
+
+Git · GitHub · Docker · Linux · GitHub Actions · Postman · VS Code
 
 ## 📊 GitHub Stats
 
