@@ -1,6 +1,6 @@
 # Hi 👋, I'm Mohammed Alaa
 
-**Junior AI/ML Engineer** who builds intelligent, data-driven applications with **Python** and modern machine learning frameworks, and who's increasingly drawn to **MLOps** and getting models into production at scale.
+**Junior AI/ML Engineer** who builds intelligent, data-driven applications with **Python** and modern machine learning frameworks, including **LLMs** and **RAG** systems, and who's increasingly drawn to **MLOps** and getting models into production at scale.
 
 I like picking up new technologies and putting them to work on real problems. Right now I'm focused on growing a little every day and contributing to projects that truly matter.
 
@@ -20,7 +20,7 @@ Python · C++
   <img src="https://skillicons.dev/icons?i=pytorch,tensorflow,sklearn,pandas,numpy,opencv,fastapi" alt="Tech Stack" />
 </p>
 
-PyTorch · TensorFlow · scikit-learn · pandas · NumPy · OpenCV · FastAPI
+PyTorch · TensorFlow · scikit-learn · pandas · NumPy · OpenCV · FastAPI · LLMs · RAG
 
 ## 🧰 Tools & Utilities
 
