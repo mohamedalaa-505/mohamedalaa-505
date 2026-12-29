@@ -29,14 +29,3 @@ PyTorch · TensorFlow · scikit-learn · pandas · NumPy · OpenCV · FastAPI ·
 </p>
 
 Git · GitHub · Docker · Linux · GitHub Actions · Postman · VS Code
-
-## 📊 GitHub Stats
-
-<p>
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=mohamedalaa-505&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub Stats" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=mohamedalaa-505&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" />
-</p>
-
-<p>
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=mohamedalaa-505&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
-</p>
