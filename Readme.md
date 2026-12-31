@@ -1,31 +1,18 @@
-# Hi 👋, I'm Mohammed Alaa
-
-**Junior AI/ML Engineer** who builds intelligent, data-driven applications with **Python** and modern machine learning frameworks, including **LLMs** and **RAG** systems, and who's increasingly drawn to **MLOps** and getting models into production at scale.
-
-I like picking up new technologies and putting them to work on real problems. Right now I'm focused on growing a little every day and contributing to projects that truly matter.
-
----
-
-## 💻 Programming Languages
-
-<p>
-  <img src="https://skillicons.dev/icons?i=py,cpp" alt="Programming Languages" />
-</p>
-
-Python · C++
-
-## 🛠️ Tech Stack
-
-<p>
-  <img src="https://skillicons.dev/icons?i=pytorch,tensorflow,sklearn,pandas,numpy,opencv,fastapi" alt="Tech Stack" />
-</p>
-
-PyTorch · TensorFlow · scikit-learn · pandas · NumPy · OpenCV · FastAPI · LLMs · RAG
-
-## 🧰 Tools & Utilities
-
-<p>
-  <img src="https://skillicons.dev/icons?i=git,github,docker,linux,githubactions,postman,vscode" alt="Tools and Utilities" />
-</p>
-
-Git · GitHub · Docker · Linux · GitHub Actions · Postman · VS Code
+# Hi 👋, I'm Mohamed Alaa
+ 
+### ✨ About Me
+ 
+Final-year AI student at Zagazig University, building LLM and RAG applications whose answers people can check. Most recently: answer evaluation and speech monitoring for an AI oral exam system.
+ 
+### 👀 I'm interested in
+ 
+- **Natural Language Processing:** Transformers, LLMs, and evaluating what they produce.
+- **Retrieval-Augmented Generation:** Grounding model answers in real source material.
+- **Computer Vision:** Detection and recognition with deep learning.
+- **Software Engineering:** System design and backends that turn models into working products.
+ 
+### 💻 Current Focus
+ 
+- **AI-Powered Oral Examination and Cheat Detection System** (graduation project): RAG question generation, LLM answer evaluation, and cheat detection, with instructors reviewing the results. I built the answer evaluation and the speech monitor, which flags moments where another speaker may be present.
+- **Tourism app for Egypt** (hackathon project): an MVP to ease overcrowding at landmarks, with a multilingual AI audio guide. I'm responsible for the backend and the frontend.
+- **Learning:** Transformers and LLMs in depth, alongside software engineering fundamentals.
